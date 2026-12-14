@@ -59,3 +59,7 @@ It re-runs the Lua converter. Afterwards:
 ```
 
 `capture.sh` copies live → repo using the list of folders and exclusions in `lib.sh`. Backups, legacy configs, runtime state, and links that point to absolute paths are left out.
+
+## License
+
+GPL-3.0-or-later (see `LICENSE.md`), inherited from [LinuxBeginnings/Hyprland-Dots](https://github.com/LinuxBeginnings/Hyprland-Dots) / JaKooLit's KoolDots. The SDDM theme in `system/sddm/simple-sddm-2` keeps its own license (`system/sddm/simple-sddm-2/LICENSE`).
