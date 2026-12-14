@@ -1,0 +1,72 @@
+diff --git a/config/hypr/UserConfigs/user_settings.lua b/config/hypr/UserConfigs/user_settings.lua
+index cdd5841..41a7d50 100644
+--- a/config/hypr/UserConfigs/user_settings.lua
++++ b/config/hypr/UserConfigs/user_settings.lua
+@@ -11,7 +11,7 @@ hl.config({
+   input = {
+     kb_layout = "us",
+     kb_variant = "",
+-    kb_model = "",
++    kb_model = "pc105+inet",
+     kb_options = "",
+     kb_rules = "",
+     repeat_rate = 50,
+diff --git a/config/hypr/configs/system_env.lua b/config/hypr/configs/system_env.lua
+index 8d7805e..92e371b 100644
+--- a/config/hypr/configs/system_env.lua
++++ b/config/hypr/configs/system_env.lua
+@@ -16,5 +16,5 @@ if not ok then
+   print("[ERROR] system_env: failed to load lua/env.lua: " .. tostring(err))
+ end
+ 
+-hl.env("QT_QUICK_CONTROLS_STYLE", "Basic")
++hl.env("QT_QUICK_CONTROLS_STYLE", "org.hyprland.style")
+ hl.env("QT_STYLE_OVERRIDE", "Fusion")
+diff --git a/config/hypr/hyprlock.conf b/config/hypr/hyprlock.conf
+index 6531b3a..4c1dce1 100644
+--- a/config/hypr/hyprlock.conf
++++ b/config/hypr/hyprlock.conf
+@@ -74,7 +74,7 @@ label {
+ # label {
+ #    monitor =
+ ##     text = cmd[update:1000] echo "$(date +"%S")"
+-    text = cmd[update:1000] echo "$(date +"%S %p")" #AM/PM
++#    text = cmd[update:1000] echo "$(date +"%S %p")" #AM/PM
+ #    color = $color11
+ #    font_size = 32
+ #    font_family = JetBrainsMono Nerd Font ExtraBold
+diff --git a/config/hypr/lua/env.lua b/config/hypr/lua/env.lua
+index ee62b84..b379712 100644
+--- a/config/hypr/lua/env.lua
++++ b/config/hypr/lua/env.lua
+@@ -20,7 +20,7 @@ hl.env("QT_AUTO_SCREEN_SCALE_FACTOR", "1")
+ hl.env("QT_WAYLAND_DISABLE_WINDOWDECORATION", "1")
+ hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
+ hl.env("QT_STYLE_OVERRIDE", "Fusion")
+-hl.env("QT_QUICK_CONTROLS_STYLE", "Basic")
++hl.env("QT_QUICK_CONTROLS_STYLE", "org.hyprland.style")
+ hl.env("GDK_SCALE", "1")
+ hl.env("QT_SCALE_FACTOR", "1")
+ hl.env("MOZ_ENABLE_WAYLAND", "1")
+diff --git a/config/hypr/lua/settings.lua b/config/hypr/lua/settings.lua
+index 4df5483..184d3ae 100644
+--- a/config/hypr/lua/settings.lua
++++ b/config/hypr/lua/settings.lua
+@@ -61,7 +61,7 @@ hl.config({
+   input = {
+     kb_layout = "us",
+     kb_variant = "",
+-    kb_model = "pc105",
++    kb_model = "pc105+inet",
+     kb_options = "",
+     kb_rules = "",
+     repeat_rate = 50,
+@@ -251,7 +251,7 @@ hl.config({
+ hl.config({
+   cursor = {
+     sync_gsettings_theme = true,
+-    no_hardware_cursors =       1,
++    no_hardware_cursors =        1,
+     enable_hyprcursor = true,
+     warp_on_change_workspace = 2,
+     no_warps = true,

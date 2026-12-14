@@ -1,0 +1,14 @@
+chatgpt-desktop-bin
+davinci-resolve
+displaylink
+evdi
+gtk-engine-murrine
+plasticity-bin
+pokemon-colorscripts-git
+pyprland
+snapd
+spacenavd
+visual-studio-code-bin
+wallust
+wlogout
+yay

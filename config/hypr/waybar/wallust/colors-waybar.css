@@ -1,0 +1,24 @@
+/* ---- 💫 https://github.com/LinuxBeginnings 💫 ---- */  
+ /* wallust template - colors-waybar */
+
+ @define-color foreground #4E5F9C;
+ @define-color background #171112;
+ @define-color background-alt rgba(23,17,18,0.25);
+ @define-color cursor #DCDAE3;
+ 
+ @define-color color0 #3F3939;
+ @define-color color1 #2A345D;
+ @define-color color2 #701003;
+ @define-color color3 #5C2E47;
+ @define-color color4 #3A4875;
+ @define-color color5 #A9160B;
+ @define-color color6 #757184;
+ @define-color color7 #C5C2CF;
+ @define-color color8 #8A8891;
+ @define-color color9 #38457C;
+ @define-color color10 #951505;
+ @define-color color11 #7B3D5F;
+ @define-color color12 #4E5F9C;
+ @define-color color13 #E11E0E;
+ @define-color color14 #9C96B0;
+ @define-color color15 #C5C2CF; 

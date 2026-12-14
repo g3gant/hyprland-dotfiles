@@ -1,0 +1,8 @@
+bluetooth.service
+displaylink.service
+NetworkManager-dispatcher.service
+NetworkManager-wait-online.service
+NetworkManager.service
+sddm.service
+spacenavd.service
+systemd-timesyncd.service
